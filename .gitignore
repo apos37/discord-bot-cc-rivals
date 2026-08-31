@@ -1,0 +1,5 @@
+# Ignore build artifacts
+/.zipignore
+
+# Local environment files, if you ever add any
+.env

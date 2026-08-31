@@ -1,0 +1,40 @@
+// Welcome messages
+const welcomeMessages = [
+  'Welcome, {{user_or_commander}}!',
+  'Welcome to the group, {{user_or_commander}}!',
+  'Glad to have you on board with us, {{user_or_commander}}!',
+  'The one and only {{user}} has joined us! Welcome to the group!',
+  'Hey {{user_or_commander}}! Welcome!!',
+  'Sweet! {{user}} is here! :wave:',
+  'Good to see you, {{user_or_commander}}!',
+  'Thanks for joining, {{user_or_commander}}!',
+  'Greetings, {{user_or_commander}}!',
+  'Welcome aboard, {{user_or_commander}}!',
+  'We\'re glad you joined us, {{user_or_commander}}!',
+  'Your presence is appreciated, {{user_or_commander}}!',
+  'It\'s a pleasure to have you here, {{user_or_commander}}!',
+  'A warm welcome to you, {{user_or_commander}}!',
+  'Welcome, {{user_or_commander}}! Enjoy your stay.',
+  'Welcome to the party, {{user_or_commander}}!',
+  'It\'s wonderful to have you here, {{user_or_commander}}!',
+  'I\'m so happy you\'re here, {{user_or_commander}}!',
+  'Hi {{user}}! What a pleasant surprise!',
+  'Yo {{user_or_commander}}! Let the good times roll!',
+  'You\'re in the right place, {{user_or_commander}}!',
+  'We\'re so glad you stopped by, {{user_or_commander}}!',
+  'Your arrival is celebrated, {{user_or_commander}}!',
+  'The infamous {{user}} has arrived!',
+  'Happy to have you fighting with us, {{user_or_commander}}!',
+  'Hi {{user_or_commander}}. :wave: Let the battles begin!',
+  'OMG!!! It\'s {{user}}!',
+  'If you guys don\'t know {{user}}, you should know they have smelly feet.',
+  'You know what\'s awesome? Rivals and {{user}}.',
+  'Aside from 13lade, {{user}} is my favorite.',
+  'I accomplished nothing today. Not a single productive thing. But {{user}} joined our group, so, yeah, today is good now.',
+  'You know what I\'m thankful for? Having {{user}} join us. And nutella.',
+  '{{user}} is cooler than a childhood secret handshake.',
+  'Welcome, {{user}}. You have a unique set of skills that can somehow turn any situation into an awkward one...'
+];
+
+// Export
+module.exports = welcomeMessages;
